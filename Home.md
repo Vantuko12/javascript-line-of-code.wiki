@@ -13,10 +13,6 @@ import javax.swing.Icon;
 import javax.swing.ImageIcon;
 import javax.swing.WindowConstants;
 
-/**
- *
- * @author Thomas Bustamante
- */
 public class Administrador extends javax.swing.JFrame {
     
     String user, nombre_usuario;
